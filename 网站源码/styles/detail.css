@@ -1,0 +1,46 @@
+/* ============================================================
+   越里文创 · styles/detail.css —— 商品详情页专用样式
+   ============================================================ */
+
+/* ---------- 商品详情 ---------- */
+.detail-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; padding: 26px 0 10px; }
+.gallery-main { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; aspect-ratio: 1 / 1; box-shadow: var(--shadow-sm); }
+.gallery-main img { width: 100%; height: 100%; object-fit: cover; transition: opacity .25s; }
+.gallery-thumbs { display: flex; gap: 12px; margin-top: 14px; }
+.gallery-thumbs button { width: 86px; height: 86px; padding: 0; border: 2px solid transparent; border-radius: 12px; overflow: hidden; background: var(--card); transition: border-color .2s, transform .2s; }
+.gallery-thumbs button:hover { transform: translateY(-2px); }
+.gallery-thumbs button.active { border-color: var(--red); }
+.gallery-thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.detail-info .detail-cat { display: inline-block; font-size: 12px; letter-spacing: 2px; color: var(--celadon); border: 1px solid rgba(95, 143, 130, .4); padding: 3px 12px; border-radius: 999px; margin-bottom: 10px; }
+.detail-info h1 { font-size: 32px; letter-spacing: 1.5px; margin-bottom: 8px; }
+.detail-info .brief { color: var(--ink-soft); font-size: 14px; margin: 0 0 18px; }
+.detail-price {
+  display: flex; align-items: baseline; gap: 12px; padding: 18px 22px; border-radius: var(--radius);
+  background: linear-gradient(120deg, #fbf1e0, #f6e6d2); border: 1px solid rgba(184, 137, 45, .22);
+}
+.detail-price .now { color: var(--red); font-family: var(--font-display); font-size: 36px; font-weight: 800; }
+.detail-price .now small { font-size: 16px; }
+.detail-price .old { color: var(--ink-soft); text-decoration: line-through; font-size: 14px; }
+.detail-price .sales { margin-left: auto; font-size: 12.5px; color: var(--ink-soft); }
+.spec-list { margin: 18px 0 6px; display: grid; gap: 8px; font-size: 13.5px; }
+.spec-list li { display: flex; gap: 10px; color: var(--ink-soft); }
+.spec-list li::before { content: "·"; color: var(--red); font-weight: 800; }
+.qty { display: inline-flex; align-items: center; height: 42px; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: #fff; }
+.qty button { width: 40px; height: 100%; border: none; background: transparent; font-size: 18px; color: var(--ink-soft); }
+.qty button:hover { color: var(--red); background: rgba(178, 58, 47, .06); }
+.qty input { width: 52px; height: 100%; border: none; text-align: center; font-size: 15px; font-weight: 600; outline: none; background: transparent; }
+.detail-actions { display: flex; align-items: center; gap: 14px; margin-top: 22px; flex-wrap: wrap; }
+.detail-service { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 18px; font-size: 12.5px; color: var(--ink-soft); }
+.detail-service span::before { content: "✓"; color: var(--celadon); margin-right: 5px; font-weight: 700; }
+.tabs { margin-top: 40px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+.tab-nav { display: flex; gap: 4px; padding: 8px 8px 0; border-bottom: 1px solid var(--line); background: rgba(239, 229, 208, .35); }
+.tab-nav button { padding: 12px 26px; border: none; background: transparent; font-size: 14px; color: var(--ink-soft); border-radius: 10px 10px 0 0; }
+.tab-nav button.active { background: var(--card); color: var(--red); font-weight: 700; box-shadow: 0 -4px 12px rgba(60, 45, 25, .06); }
+.tab-pane { display: none; padding: 26px 28px; font-size: 14px; color: var(--ink-soft); }
+.tab-pane.active { display: block; animation: fadeIn .35s ease; }
+.tab-pane p { margin: 0 0 12px; }
+.review { padding: 14px 0; border-bottom: 1px dashed var(--line); }
+.review:last-child { border-bottom: none; }
+.review b { color: var(--ink); }
+.review .stars { color: #d59a34; margin-left: 8px; letter-spacing: 2px; }
+.review p { margin: 6px 0 0; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>商品搜索 · 越里文创</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/list.css">
+</head>
+<body data-page="search">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <span>搜索</span></div>
+    <div class="page-head">
+      <h1>搜索商品</h1>
+      <p id="searchSub">输入关键字，找一件越地好物</p>
+    </div>
+
+    <div class="list-toolbar" style="margin-top:20px">
+      <form class="header-search" action="search.html" method="get" style="display:flex">
+        <input type="text" name="q" id="searchInput" placeholder="搜索折扇、书签、黄酒…" style="width:320px">
+        <button type="submit" aria-label="搜索">⌕</button>
+      </form>
+      <span class="count" id="searchCount"></span>
+    </div>
+
+    <div class="chips" id="hotWords" style="margin-bottom:20px"></div>
+    <div class="product-grid" id="searchGrid"></div>
+    <div class="empty" id="searchEmpty" style="display:none">
+      <div class="empty-ico">⌕</div>
+      <p id="emptyText">没有找到相关商品。</p>
+      <a class="btn btn-outline" href="list.html">看看全部商品</a>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>购物车 · 越里文创</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/cart.css">
+</head>
+<body data-page="cart">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <span>购物车</span></div>
+    <div class="page-head">
+      <h1>购物车</h1>
+      <p>初始购物车会从商品中随机放 3 件，可修改数量、删除或选择结算。</p>
+    </div>
+
+    <div id="cartArea" style="margin-top:22px">
+      <div class="cart-wrap">
+        <div class="cart-head">
+          <label><input type="checkbox" id="checkAll" aria-label="全选"></label>
+          <span>商品名称</span>
+          <span>单价</span>
+          <span>数量</span>
+          <span>小计</span>
+          <span>操作</span>
+        </div>
+        <div id="cartRows"></div>
+      </div>
+      <div class="cart-foot">
+        <div>
+          <input type="checkbox" id="checkAll2" style="accent-color:#b23a2f"> <label for="checkAll2">全选</label>
+          <span class="muted" style="margin-left:14px;font-size:13px" id="selHint"></span>
+        </div>
+        <div class="total">合计（不含运费）：<b id="cartTotal">¥0</b></div>
+        <div>
+          <a class="btn btn-ghost" href="list.html">继续购物</a>
+          <button class="btn btn-primary" id="goOrder">去结算</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="empty" id="cartEmpty" style="display:none">
+      <div class="empty-ico">🛒</div>
+      <p>购物车还是空的，去挑一件越地好物吧。</p>
+      <a class="btn btn-primary" href="list.html">去逛逛</a>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/cart.js"></script>
+</body>
+</html>

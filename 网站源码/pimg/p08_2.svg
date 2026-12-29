@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#efe4cf"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#6b4227"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c572"/><stop offset="1" stop-color="#b8862e"/></linearGradient>
+  <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d3c6"/><stop offset="1" stop-color="#7fa393"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f1e7d3"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3bb63"/><stop offset="1" stop-color="#a56a20"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="168" fill="none" stroke="#2b3330" stroke-width="1.2" opacity="0.10"/>
+<circle cx="200" cy="200" r="150" fill="none" stroke="#2b3330" stroke-width="6" opacity="0.05"/>
+<g transform="translate(200 200) scale(1.25) translate(-200 -200)"><g>
+  <path d="M200 96 C230 112 262 142 268 188 C274 240 250 286 200 292 C150 286 126 240 132 188 C138 142 170 112 200 96 Z" fill="#2f4a6b"/>
+  <path d="M200 96 C230 112 262 142 268 188 C274 240 250 286 200 292 C150 286 126 240 132 188 C138 142 170 112 200 96 Z" fill="none" stroke="#20334d" stroke-width="3"/>
+  <path d="M148 142 q52 22 104 0" fill="none" stroke="#e8dcc2" stroke-width="3" opacity=".8"/>
+  <path d="M146 142 C158 128 182 122 200 122 C218 122 242 128 254 142" fill="none" stroke="#1c2c42" stroke-width="6"/>
+  <path d="M146 142 q-20 10 -22 36" fill="none" stroke="#1c2c42" stroke-width="4"/>
+  <path d="M254 142 q20 10 22 36" fill="none" stroke="#1c2c42" stroke-width="4"/>
+  <g stroke="#cfe0ea" stroke-width="2" opacity=".55" fill="none">
+    <path d="M160 196 q20 -14 40 0 t40 0"/>
+    <path d="M152 224 q24 -16 48 0 t48 0"/>
+    <path d="M164 252 q18 -12 36 0 t36 0"/>
+  </g>
+  <circle cx="200" cy="132" r="7" fill="#d9b05a"/>
+  <path d="M200 292 q-8 26 -18 38" fill="none" stroke="#b23a2f" stroke-width="3"/>
+  <path d="M182 330 l-8 26 M188 332 l-2 28 M196 332 l4 26" stroke="#b23a2f" stroke-width="3"/>
+</g></g>
+<g transform="translate(338 338)">
+  <rect width="34" height="34" rx="5" fill="#b23a2f" opacity=".92"/>
+  <text x="17" y="24" font-size="19" text-anchor="middle" fill="#fff" font-family="SimSun, serif">越</text>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户注册 · 越里文创</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body data-page="reg">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <span>用户注册</span></div>
+
+    <div class="auth-layout">
+      <div class="auth-visual">
+        <div>
+          <h2>加入越里</h2>
+          <p>注册越里文创账号，收藏喜欢的越地好物，把绍兴的手艺带回家。</p>
+        </div>
+      </div>
+      <div class="auth-card">
+        <h1>创建账号</h1>
+        <p class="auth-sub">填写以下信息完成注册（本地演示，数据保存在浏览器）</p>
+
+        <form id="regForm" novalidate>
+          <div class="form-row" id="rowU">
+            <label for="rUser">用户名</label>
+            <input type="text" id="rUser" maxlength="12" placeholder="2–12 位中文、字母、数字或下划线" autocomplete="username">
+            <div class="form-hint">将显示在页头，例如：杨乐凯</div>
+            <div class="form-error" id="errU"></div>
+          </div>
+          <div class="form-row" id="rowPhone">
+            <label for="rPhone">手机号码</label>
+            <input type="tel" id="rPhone" maxlength="11" placeholder="11 位手机号码" autocomplete="tel">
+            <div class="form-error" id="errPhone"></div>
+          </div>
+          <div class="form-row" id="rowPwd">
+            <label for="rPwd">密码</label>
+            <input type="password" id="rPwd" maxlength="20" placeholder="6–20 位，需同时包含字母和数字" autocomplete="new-password">
+            <div class="form-error" id="errPwd"></div>
+          </div>
+          <div class="form-row" id="rowPwd2">
+            <label for="rPwd2">确认密码</label>
+            <input type="password" id="rPwd2" maxlength="20" placeholder="请再次输入密码" autocomplete="new-password">
+            <div class="form-error" id="errPwd2"></div>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="agree"> 我已阅读并同意《越里文创用户注册协议》
+          </label>
+          <div class="form-error" id="errAgree" style="margin-top:-12px;margin-bottom:10px"></div>
+          <button class="btn btn-primary btn-block" type="submit" id="regBtn">注 册</button>
+        </form>
+
+        <div class="auth-links">
+          <span>已有账号？<a href="login.html">去登录</a></span>
+          <a href="login.html">返回登录</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/reg.js"></script>
+</body>
+</html>

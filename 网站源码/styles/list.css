@@ -1,0 +1,21 @@
+/* ============================================================
+   越里文创 · styles/list.css —— 列表页 / 搜索页专用样式
+   ============================================================ */
+
+/* ---------- 列表页 / 搜索页 ---------- */
+.list-layout { display: grid; grid-template-columns: 230px 1fr; gap: 28px; align-items: start; }
+.filter-panel { position: sticky; top: calc(var(--header-h) + 18px); background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow-sm); }
+.filter-panel h3 { font-size: 16px; letter-spacing: 2px; margin-bottom: 12px; }
+.filter-group { padding: 14px 0; border-top: 1px dashed var(--line); }
+.filter-group > b { display: block; font-size: 13px; margin-bottom: 10px; letter-spacing: 1px; }
+.filter-item { display: flex; align-items: center; gap: 8px; padding: 6px 0; font-size: 13.5px; color: var(--ink-soft); cursor: pointer; }
+.filter-item:hover { color: var(--red); }
+.filter-item.active { color: var(--red); font-weight: 600; }
+.filter-item em { margin-left: auto; font-style: normal; font-size: 11.5px; color: var(--ink-soft); }
+.filter-panel select { width: 100%; height: 36px; border: 1px solid var(--line); border-radius: 8px; padding: 0 10px; background: #fff; }
+.list-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
+.list-toolbar .count { font-size: 13px; color: var(--ink-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-block; padding: 7px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 13px; color: var(--ink-soft); }
+.chip:hover { border-color: var(--red); color: var(--red); }
+.chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }

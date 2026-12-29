@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e2a2b"/><stop offset="1" stop-color="#33443f"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#6b4227"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c572"/><stop offset="1" stop-color="#b8862e"/></linearGradient>
+  <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d3c6"/><stop offset="1" stop-color="#7fa393"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f1e7d3"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3bb63"/><stop offset="1" stop-color="#a56a20"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="168" fill="none" stroke="#e9dcc0" stroke-width="1.2" opacity="0.22"/>
+<circle cx="200" cy="200" r="150" fill="none" stroke="#e9dcc0" stroke-width="6" opacity="0.10"/>
+<g>
+  <ellipse cx="200" cy="316" rx="120" ry="12" fill="#000" opacity=".08"/>
+  <path d="M200 300 L74 139 A205 205 0 0 1 326 139 Z" fill="#f7ecd6" stroke="#8a6a42" stroke-width="3"/>
+  <clipPath id="cpFan"><path d="M200 300 L74 139 A205 205 0 0 1 326 139 Z"/></clipPath>
+  <g clip-path="url(#cpFan)">
+    <path d="M40 200 Q120 128 190 185 T360 160 L360 320 L40 320 Z" fill="#33403b" opacity=".78"/>
+    <path d="M40 236 Q140 178 225 232 T360 208 L360 320 L40 320 Z" fill="#5d6d64" opacity=".55"/>
+    <path d="M40 268 Q150 226 240 268 T360 252 L360 320 L40 320 Z" fill="#8a9a8f" opacity=".45"/>
+    <circle cx="286" cy="128" r="18" fill="#c0543c" opacity=".8"/>
+  </g>
+  <g stroke="#8a6a42" stroke-width="2" opacity=".85">
+    <line x1="200" y1="300" x2="76" y2="139"/><line x1="200" y1="300" x2="104" y2="116"/>
+    <line x1="200" y1="300" x2="133" y2="99"/><line x1="200" y1="300" x2="166" y2="91"/>
+    <line x1="200" y1="300" x2="200" y2="88"/><line x1="200" y1="300" x2="234" y2="91"/>
+    <line x1="200" y1="300" x2="267" y2="99"/><line x1="200" y1="300" x2="296" y2="116"/>
+    <line x1="200" y1="300" x2="324" y2="139"/>
+  </g>
+  <circle cx="200" cy="300" r="11" fill="#8a6a42"/><circle cx="200" cy="300" r="5" fill="#e8d3a7"/>
+</g>
+<g transform="translate(338 338)">
+  <rect width="34" height="34" rx="5" fill="#b23a2f" opacity=".92"/>
+  <text x="17" y="24" font-size="19" text-anchor="middle" fill="#fff" font-family="SimSun, serif">越</text>
+</g>
+</svg>

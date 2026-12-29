@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人中心 · 越里文创</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body data-page="admin">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <span>个人中心</span></div>
+
+    <!-- 未登录 -->
+    <div class="empty" id="adminGuest" style="display:none">
+      <div class="empty-ico">◌</div>
+      <p>请先登录后查看个人中心与订单。</p>
+      <a class="btn btn-primary" href="login.html?redirect=admin.html">去登录</a>
+    </div>
+
+    <!-- 已登录 -->
+    <div id="adminArea" style="display:none">
+      <div class="page-head">
+        <h1>个人中心 <span style="font-size:18px;color:#4a5457" id="helloUser"></span></h1>
+        <p>查看订单记录与站内商品概况（课程项目演示：数据保存在浏览器本地）。</p>
+      </div>
+
+      <div class="admin-stats">
+        <div class="stat-card"><small>商品总数</small><b id="statProducts">0</b><span>件上架文创</span></div>
+        <div class="stat-card"><small>商品分类</small><b id="statCats">0</b><span>个文创业态</span></div>
+        <div class="stat-card"><small>我的订单</small><b id="statOrders">0</b><span>笔订单记录</span></div>
+        <div class="stat-card"><small>注册用户</small><b id="statUsers">0</b><span>位越里会员</span></div>
+      </div>
+
+      <section class="section" style="padding-top:10px">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">订单记录</h2>
+            <p class="section-sub">提交订单后会自动出现在这里</p>
+          </div>
+        </div>
+        <div class="order-card">
+          <table class="table" id="orderTable">
+            <thead>
+              <tr><th>订单号</th><th>下单时间</th><th>商品</th><th>件数</th><th>金额</th><th>收货人</th><th>状态</th></tr>
+            </thead>
+            <tbody id="orderBody"></tbody>
+          </table>
+          <div class="empty" id="orderEmpty" style="display:none;padding:40px 20px">
+            <p style="margin:0">还没有订单记录，去挑一件越地好物吧。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:10px">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">商品一览</h2>
+            <p class="section-sub">共 12 件上架商品，库存偏低会以黄色标记</p>
+          </div>
+        </div>
+        <div class="order-card" style="overflow-x:auto">
+          <table class="table">
+            <thead>
+              <tr><th>编号</th><th>商品名称</th><th>分类</th><th>单价</th><th>库存</th><th>销量</th><th>状态</th></tr>
+            </thead>
+            <tbody id="productBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/admin.js"></script>
+</body>
+</html>

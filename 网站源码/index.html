@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>越里文创 · 绍兴非遗文创电商网站</title>
+  <meta name="description" content="越里文创：绍兴非遗与鲁迅故里文创，折扇、青瓷、花雕、书签、香囊等十二件越地好物。">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/index.css">
+</head>
+<body data-page="index">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- 首页轮播 -->
+    <section class="hero" id="hero" aria-label="首页轮播">
+      <div class="hero-slide active" style="background-image:url('images/hero1.svg')">
+        <div class="container hero-copy">
+          <p class="eyebrow">绍兴非遗 · 城市礼物</p>
+          <h1>把绍兴的非遗<br>带回家</h1>
+          <p>从兰亭的折扇到百草园的书签，十二件越地好物，都是一段可以带走的故事。</p>
+          <a class="btn btn-primary" href="list.html">逛逛好物</a>
+          <a class="btn btn-ghost" href="#news">最新动态</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('images/hero2.svg')">
+        <div class="container hero-copy">
+          <p class="eyebrow">兰亭一扇 · 越韵千年</p>
+          <h1>一扇一世界<br>开合皆风雅</h1>
+          <p>水墨折扇、青瓷茶盏、宣纸信笺——文房四事，案头清供。</p>
+          <a class="btn btn-primary" href="list.html?cat=c1">看文房雅趣</a>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('images/hero3.svg')">
+        <div class="container hero-copy">
+          <p class="eyebrow">乌篷船影 · 黄酒微醺</p>
+          <h1>水乡风物<br>慢慢带回家</h1>
+          <p>花雕、桂花酿、草木染香囊，是绍兴的日常。</p>
+          <a class="btn btn-primary" href="list.html?cat=c3">逛绍兴风物</a>
+        </div>
+      </div>
+      <button class="hero-arrow prev" id="heroPrev" aria-label="上一张">‹</button>
+      <button class="hero-arrow next" id="heroNext" aria-label="下一张">›</button>
+      <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- 商品分类入口 -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">商品分类</h2>
+            <p class="section-sub">越地手艺，四种带走方式</p>
+          </div>
+          <a class="link-more" href="list.html">查看全部 →</a>
+        </div>
+        <div class="category-strip" id="categoryStrip"></div>
+      </div>
+    </section>
+
+    <!-- 最新动态 -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">最新动态</h2>
+            <p class="section-sub">上新、手作人与年节的故事</p>
+          </div>
+        </div>
+        <div class="news-grid">
+          <article class="news-card featured reveal">
+            <a class="nc-img" href="detail.html?id=12"><img src="pimg/p12_3.svg" alt="青瓷莲花盖碗上新"></a>
+            <div class="nc-body">
+              <span class="nc-date">2026.12.18</span>
+              <h3><a href="detail.html?id=12">冬季上新：青瓷莲花盖碗到店</a></h3>
+              <p>越窑青瓷非遗手作人第三次开窑，盖、碗、托三才合一，釉色如雨后远山。首批仅 30 套，售完即止。</p>
+            </div>
+          </article>
+          <article class="news-card reveal">
+            <a class="nc-img" href="detail.html?id=2"><img src="pimg/p02_2.svg" alt="越窑青瓷手作人"></a>
+            <div class="nc-body">
+              <span class="nc-date">2026.12.05</span>
+              <h3><a href="detail.html?id=2">与越窑青瓷的第三次合作</a></h3>
+              <p>我们和上虞的拉坯师傅一起，把莲瓣纹刻得更浅一点——为了让茶汤的颜色透出来。</p>
+            </div>
+          </article>
+          <article class="news-card reveal">
+            <a class="nc-img" href="detail.html?id=11"><img src="pimg/p11_1.svg" alt="年货节预告"></a>
+            <div class="nc-body">
+              <span class="nc-date">2026.11.28</span>
+              <h3><a href="detail.html?id=11">年货节预告：茶礼与黄酒礼盒</a></h3>
+              <p>平水日铸与十年花雕组合装即将上线，满 199 减 30，提前预订可备注发货日期。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 热销推荐 -->
+    <section class="section" id="hot">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">热销推荐</h2>
+            <p class="section-sub">大家都带走了哪一件</p>
+          </div>
+          <a class="link-more" href="list.html?sort=sales">按销量看全部 →</a>
+        </div>
+        <div class="product-grid" id="hotGrid"></div>
+      </div>
+    </section>
+
+    <!-- 全部商品（分类过滤） -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">全部好物</h2>
+            <p class="section-sub">十二件越地文创，点击分类筛选</p>
+          </div>
+          <a class="link-more" href="list.html">进入分类页 →</a>
+        </div>
+        <div class="chips" id="homeChips" style="margin-bottom:22px"></div>
+        <div class="product-grid" id="homeGrid"></div>
+      </div>
+    </section>
+
+    <!-- 服务承诺 -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="features">
+          <div class="feature"><span class="f-ico">送</span><div><b>满 99 元包邮</b><br><small>全国包邮，偏远地区补差</small></div></div>
+          <div class="feature"><span class="f-ico">手</span><div><b>非遗手作</b><br><small>与越地手作人直接合作</small></div></div>
+          <div class="feature"><span class="f-ico">换</span><div><b>7 天无理由</b><br><small>不影响二次销售可退换</small></div></div>
+          <div class="feature"><span class="f-ico">原</span><div><b>绍兴原产</b><br><small>从越城发货，附手写卡</small></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/index.js"></script>
+</body>
+</html>

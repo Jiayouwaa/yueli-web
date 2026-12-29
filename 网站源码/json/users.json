@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "username": "杨乐凯",
+    "password": "123456",
+    "phone": "13805750001",
+    "email": "yanglk@example.com",
+    "regDate": "2026-12-01",
+    "addresses": [
+      { "name": "杨乐凯", "phone": "13805750001", "address": "浙江省绍兴市越城区环城西路508号 河西校区" },
+      { "name": "杨乐凯", "phone": "13805750001", "address": "浙江省绍兴市越城区城南大道 学府公寓 3 幢" },
+      { "name": "杨乐凯", "phone": "13805750002", "address": "浙江省杭州市西湖区文三路 478 号 华星大厦" }
+    ]
+  },
+  {
+    "id": 2,
+    "username": "朱威运",
+    "password": "123456",
+    "phone": "13805750002",
+    "email": "zhuwy@example.com",
+    "regDate": "2026-12-01"
+  },
+  {
+    "id": 3,
+    "username": "王小雨",
+    "password": "123456",
+    "phone": "13805750003",
+    "email": "wangxy@example.com",
+    "regDate": "2026-12-03"
+  },
+  {
+    "id": 4,
+    "username": "陈思远",
+    "password": "abc123",
+    "phone": "13805750004",
+    "email": "chensy@example.com",
+    "regDate": "2026-12-08"
+  },
+  {
+    "id": 5,
+    "username": "赵一诺",
+    "password": "abc123",
+    "phone": "13805750005",
+    "email": "zhaoyn@example.com",
+    "regDate": "2026-12-12"
+  }
+]

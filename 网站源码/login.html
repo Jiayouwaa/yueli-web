@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户登录 · 越里文创</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/auth.css">
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a> / <span>用户登录</span></div>
+
+    <div class="auth-layout">
+      <div class="auth-visual">
+        <div>
+          <h2>越里文创</h2>
+          <p>登录后可查看订单、管理收货地址，把绍兴的故事一件件带回家。</p>
+        </div>
+      </div>
+      <div class="auth-card">
+        <h1>欢迎回来</h1>
+        <p class="auth-sub">使用用户名和密码登录越里文创</p>
+
+        <form id="loginForm" novalidate>
+          <div class="form-row" id="rowUsername">
+            <label for="username">用户名</label>
+            <input type="text" id="username" name="username" placeholder="请输入用户名" autocomplete="username">
+            <div class="form-error" id="errUsername"></div>
+          </div>
+          <div class="form-row" id="rowPassword">
+            <label for="password">密码</label>
+            <input type="password" id="password" name="password" placeholder="请输入密码" autocomplete="current-password">
+            <div class="form-error" id="errPassword"></div>
+          </div>
+          <label class="check-row"><input type="checkbox" id="remember" checked> 记住我（下次自动显示用户名）</label>
+          <button class="btn btn-primary btn-block" type="submit" id="loginBtn">登 录</button>
+        </form>
+
+        <div class="auth-links">
+          <a href="javascript:;" id="forgot">忘记密码？</a>
+          <span>还没有账号？<a href="reg.html">立即注册</a></span>
+        </div>
+
+        <div class="demo-accounts">
+          <b>演示账号</b>（数据来自 data/users.json）<br>
+          杨乐凯 / 123456 · 朱威运 / 123456 · 王小雨 / 123456<br>
+          陈思远 / abc123 · 赵一诺 / abc123
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/login.js"></script>
+</body>
+</html>

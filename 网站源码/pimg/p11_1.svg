@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf6ea"/><stop offset="1" stop-color="#efe4cf"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#6b4227"/></linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c572"/><stop offset="1" stop-color="#b8862e"/></linearGradient>
+  <linearGradient id="cel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9d3c6"/><stop offset="1" stop-color="#7fa393"/></linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#f1e7d3"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3bb63"/><stop offset="1" stop-color="#a56a20"/></linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="168" fill="none" stroke="#2b3330" stroke-width="1.2" opacity="0.10"/>
+<circle cx="200" cy="200" r="150" fill="none" stroke="#2b3330" stroke-width="6" opacity="0.05"/>
+<g>
+  <ellipse cx="200" cy="308" rx="116" ry="14" fill="#000" opacity=".10"/>
+  <rect x="80" y="150" width="240" height="150" rx="6" fill="#3f6b5e"/>
+  <rect x="80" y="150" width="240" height="34" fill="#2f5549"/>
+  <rect x="80" y="150" width="240" height="150" rx="6" fill="none" stroke="#26443a" stroke-width="2"/>
+  <rect x="186" y="150" width="28" height="150" fill="#c9a15a" opacity=".9"/>
+  <rect x="80" y="200" width="240" height="22" fill="#c9a15a" opacity=".9"/>
+  <rect x="120" y="256" width="160" height="34" rx="3" fill="#f4ead4"/>
+  <text x="200" y="280" font-size="20" text-anchor="middle" fill="#3f6b5e" font-family="SimSun, serif">平水日铸 · 茶礼</text>
+  <path d="M200 138 q-30 -18 -46 -6 q20 18 46 12 Z" fill="#c9a15a"/>
+  <path d="M200 138 q30 -18 46 -6 q-20 18 -46 12 Z" fill="#c9a15a"/>
+  <circle cx="200" cy="136" r="10" fill="#d9b05a"/>
+</g>
+<g transform="translate(338 338)">
+  <rect width="34" height="34" rx="5" fill="#b23a2f" opacity=".92"/>
+  <text x="17" y="24" font-size="19" text-anchor="middle" fill="#fff" font-family="SimSun, serif">越</text>
+</g>
+</svg>
